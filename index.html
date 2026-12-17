@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#090711">
+  <title>ATLAS AI — Sua inteligência. Sem limites.</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="app">
+    <aside class="sidebar" id="sidebar">
+      <div class="brand"><div class="logo">A</div><div><b>ATLAS AI</b><small>Sua inteligência. Sem limites.</small></div></div>
+      <button class="new-chat" id="newChat">＋ Nova conversa</button>
+      <div class="side-label">MENU</div>
+      <button class="side-item active">◉ Conversa livre</button>
+      <div class="side-label history-label">RECENTES</div>
+      <div id="history" class="history"><p class="empty-history">Suas conversas aparecerão aqui.</p></div>
+      <div class="side-bottom"><span class="status-dot"></span> Assistente online</div>
+    </aside>
+
+    <main class="main">
+      <header class="topbar">
+        <button class="menu-btn" id="menuBtn" aria-label="Abrir menu">☰</button>
+        <span class="mobile-brand">✦ ATLAS AI</span>
+        <span class="model-pill"><i></i> Conversa livre</span>
+      </header>
+
+      <section class="conversation" id="conversation">
+        <div class="welcome" id="welcome">
+          <div class="welcome-icon">✦</div>
+          <p class="eyebrow">INTELIGÊNCIA ARTIFICIAL</p>
+          <h1>Como posso ajudar<br><span>hoje?</span></h1>
+          <p class="sub">Pergunte, explore ideias ou simplesmente converse. Estou aqui para ajudar.</p>
+          <div class="suggestions">
+            <button class="suggestion" data-prompt="Explique um assunto difícil de um jeito simples."><b>✧ Aprender algo</b><small>Explique um assunto de forma simples</small></button>
+            <button class="suggestion" data-prompt="Me ajude a ter ideias para um projeto."><b>◇ Criar ideias</b><small>Encontre inspiração para um projeto</small></button>
+            <button class="suggestion" data-prompt="Me ajude a resolver um problema no computador."><b>⌘ Tecnologia</b><small>Computadores, jogos e programação</small></button>
+          </div>
+        </div>
+        <div class="messages" id="messages" aria-live="polite"></div>
+      </section>
+
+      <footer class="composer-wrap">
+        <form class="composer" id="chatForm">
+          <textarea id="prompt" rows="1" placeholder="Envie uma mensagem para a ATLAS AI..." aria-label="Sua mensagem"></textarea>
+          <button class="send" id="sendBtn" type="submit" aria-label="Enviar mensagem">↑</button>
+        </form>
+        <p class="disclaimer">A ATLAS AI pode cometer erros. Confira informações importantes.</p>
+      </footer>
+    </main>
+  </div>
+  <script src="app.js"></script>
+</body>
+</html>
